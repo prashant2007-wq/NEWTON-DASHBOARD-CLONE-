@@ -1,0 +1,25 @@
+.scorecard-page {
+  flex: 1;
+  padding: 32px 40px;
+  background: #fff;
+}
+.scorecard-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.subject-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.muted { color: #6b7280; }
+.muted.small { font-size: 12px; }
+.scorecard-compact { background:#f3f4f6;padding:10px;border-radius:8px; }
+.score-table { margin-top: 12px; border-radius:8px; overflow:hidden; }
+.table-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr; gap:12px; padding:12px 16px; border-bottom:1px solid #eef2f6; align-items:center; }
+.table-row.header { background:#f9fafb; text-transform:uppercase; font-weight:600; color:#6b7280; }
+.table-row .bold { font-weight:700; color:#111827 }
+.muted-row { color:#9ca3af }
+.attendance-card { margin-top:16px; border-radius:8px; background:#fff; box-shadow:0 1px 2px rgba(0,0,0,0.03); }
+.attendance-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap:12px; padding:12px 16px; border-bottom:1px solid #eef2f6; align-items:center; }

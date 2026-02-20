@@ -1,0 +1,14 @@
+.app {
+	min-height: 100vh;
+	height: 100vh;
+	background: #f7f9fc;
+	display: flex;
+	flex-direction: column;
+}
+
+.app-body {
+	display: flex;
+	flex: 1;
+	align-items: stretch;
+	gap: 0;
+}
